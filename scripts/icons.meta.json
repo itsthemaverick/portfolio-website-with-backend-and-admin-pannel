@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "accent": "#6f1d1a",
+    "onAccent": "#ffffff",
+    "backgroundLight": "#f6f3ed",
+    "monogram": "YB",
+    "name": "Yashraj Bhogade",
+    "font": {
+      "name": "Display",
+      "family": "Inter",
+      "weight": 500,
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63"
+    },
+    "renderer": [
+      {
+        "name": "next",
+        "version": "16.4.6",
+        "integrity": "16.4.6"
+      },
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "integrity": "19.3.1"
+      },
+      {
+        "name": "sharp",
+        "version": "0.35.5",
+        "integrity": "0.35.5"
+      }
+    ]
+  },
+  "generatorDigest": "659455902939fa7387b60185d650f7258fa93edd86b2a4e097e669901a4d7dcb",
+  "files": {
+    "app/favicon.ico": "e6ec78c85659e66776a4c5fdebf746283045c9d1f38cfb93dcc0feaffdbb8b71",
+    "app/icon.png": "2e6001829357a848751e0c3b7efa55328a4a0891e01f719c7ccb2b3b2e4df078",
+    "app/apple-icon.png": "9a70b634a0b7356a7455764d8d4e66ef8986e8ce2a85a1ed894d3276623623a4",
+    "public/images/icons/icon-192.png": "b0ff789e30dbc48b4679d870530abb3d676a95fa69269b86d3f220b7c5518ed3",
+    "public/images/icons/icon-512.png": "24e34fd8efc797f440074f69c928bd770aa5172a86f1d2044e17c2f659c18124",
+    "public/images/icons/icon-maskable-512.png": "baaed8cd582261c1c43bbd62c9ea9cadb94209860f5863952a51fae5e2d9830e",
+    "app/manifest.json": "3ba0b892c8f629672569ef79c1e2183af3483b5e19d9a87d573b39b855d979d5"
+  }
+}

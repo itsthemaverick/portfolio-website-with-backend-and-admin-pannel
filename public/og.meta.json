@@ -1,0 +1,161 @@
+{
+  "size": {
+    "width": 1200,
+    "height": 630
+  },
+  "fonts": [
+    {
+      "name": "Display",
+      "family": "Inter",
+      "weight": 500,
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63"
+    },
+    {
+      "name": "Mono",
+      "family": "JetBrains Mono",
+      "weight": 500,
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8-qxjPQ.ttf",
+      "sha256": "3386a05f6ece969e4537de6be894170d20558e82f7d56c8c5d332972ef172160"
+    },
+    {
+      "name": "Body",
+      "family": "Newsreader",
+      "weight": 400,
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/newsreader/v26/cY9qfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBCzBDXXD9JVF438weI_ADA.ttf",
+      "sha256": "b8f5e0a8bdd6a12c722ca5635d9da87e77ccbb2d0172112e34e00c4e55f2cd5a"
+    }
+  ],
+  "renderer": [
+    {
+      "name": "next",
+      "version": "16.4.6",
+      "integrity": "16.4.6"
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "integrity": "19.3.1"
+    },
+    {
+      "name": "sharp",
+      "version": "0.35.5",
+      "integrity": "0.35.5"
+    }
+  ],
+  "profile": {
+    "name": "Yashraj Bhogade",
+    "employer": "ICAAI",
+    "focus": "Machine learning, agentic workflows, and neural architectures",
+    "countriesVisited": 1,
+    "computingSince": 2018,
+    "currentCity": "Pune"
+  },
+  "colors": {
+    "ink": "#292a2e",
+    "paper": "#f6f3ed",
+    "body": "#292a2e",
+    "graphite": "#646269",
+    "accent": "#6f1d1a",
+    "hairline": "rgba(35, 39, 46, 0.14)"
+  },
+  "generatorDigest": "72dc6e995451a63ccca700b58bd583eb9614ee5ec27b9897d948a3a80fe238f2",
+  "imageDigest": "445a9740b2bf620addb87dd79e99fd8b9ff7310b3bce36580d6710d36b477ac6",
+  "posts": [
+    {
+      "slug": "prompt-injection-breaking-the-trust-boundary",
+      "path": "/og/writing/prompt-injection-breaking-the-trust-boundary.png",
+      "title": "Prompt Injection: Inside the Broken Trust Boundary",
+      "description": "How control-plane instructions and untrusted data collapse into a single token stream—direct vs. indirect attacks, RAG poisoning, and a reproducible lab.",
+      "date": "2026-11-16",
+      "dateLabel": "November 16, 2026",
+      "readout": [
+        {
+          "label": "Words",
+          "value": "1,068"
+        },
+        {
+          "label": "Unique external links",
+          "value": "1"
+        },
+        {
+          "label": "Reading time",
+          "value": "5 min"
+        }
+      ],
+      "imageDigest": "c4fce4ffeb1236d9461a22be3025b546fd3d9c3d4a1d5f65f943cc279c130f54"
+    },
+    {
+      "slug": "ai-red-teaming-systematic-adversarial-testing",
+      "path": "/og/writing/ai-red-teaming-systematic-adversarial-testing.png",
+      "title": "AI Red Teaming: Turning Adversarial Chaos into a Repeatable Playbook",
+      "description": "From threat modeling and multi-turn Crescendo trees to automated evaluation harnesses and regression gates you can run locally.",
+      "date": "2026-11-10",
+      "dateLabel": "November 10, 2026",
+      "readout": [
+        {
+          "label": "Words",
+          "value": "1,001"
+        },
+        {
+          "label": "Unique external links",
+          "value": "0"
+        },
+        {
+          "label": "Reading time",
+          "value": "4 min"
+        }
+      ],
+      "imageDigest": "74460cf5740aa0e157f6188dbfbef2886b12b4d594aaf7d9c37d6ca86a8200eb"
+    },
+    {
+      "slug": "why-i-chose-parrot-os-over-omarchy",
+      "path": "/og/writing/why-i-chose-parrot-os-over-omarchy.png",
+      "title": "Why I Chose Parrot OS Over Omarchy for Security & Systems Work",
+      "description": "Comparing Parrot Security OS and Omarchy (Hyprland on Arch) across kernel isolation, offensive tooling, reproducibility, and daily engineering friction.",
+      "date": "2026-11-02",
+      "dateLabel": "November 2, 2026",
+      "readout": [
+        {
+          "label": "Words",
+          "value": "1,077"
+        },
+        {
+          "label": "Unique external links",
+          "value": "0"
+        },
+        {
+          "label": "Reading time",
+          "value": "5 min"
+        }
+      ],
+      "imageDigest": "d9cf68a45a14a90c5bc69d98886abd717a44501773fac2c02c1a6dce2453444f"
+    },
+    {
+      "slug": "building-a-neural-network-from-scratch-in-c",
+      "path": "/og/writing/building-a-neural-network-from-scratch-in-c.png",
+      "title": "Building a Neural Network from Scratch in C",
+      "description": "Exploring the mechanics of neural computation, forward propagation, and backpropagation in pure C without external machine learning frameworks.",
+      "date": "2026-10-15",
+      "dateLabel": "October 15, 2026",
+      "readout": [
+        {
+          "label": "Words",
+          "value": "331"
+        },
+        {
+          "label": "Unique external links",
+          "value": "0"
+        },
+        {
+          "label": "Reading time",
+          "value": "1 min"
+        }
+      ],
+      "imageDigest": "eaa499290a5e39c41ca5a4cba17b591f9f00c9968c9f48cfba9ac29556f3bceb"
+    }
+  ]
+}
